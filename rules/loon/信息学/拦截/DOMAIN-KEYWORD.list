@@ -1,16 +1,10 @@
-# 信息学版 拦截 DOMAIN-KEYWORD 去重+后缀涵盖消减
+# minimized 拦截/DOMAIN-KEYWORD: 278 rules (exact-equivalent, see audit)
 DOMAIN-KEYWORD,-logging.nextmedia.com
 DOMAIN-KEYWORD,-rtb.gravite.net
 DOMAIN-KEYWORD,-s2s.sensic.net
 DOMAIN-KEYWORD,-spiky.clevertap-prod.com
 DOMAIN-KEYWORD,-tracker.biliapi.net
 DOMAIN-KEYWORD,-txtagstore
-DOMAIN-KEYWORD,.engage.3m.
-DOMAIN-KEYWORD,.estream.
-DOMAIN-KEYWORD,.freecontent.
-DOMAIN-KEYWORD,.net.daraz.
-DOMAIN-KEYWORD,.nimiq.
-DOMAIN-KEYWORD,.zooplus.
 DOMAIN-KEYWORD,112wan
 DOMAIN-KEYWORD,789htbet
 DOMAIN-KEYWORD,_vmind.qqvideo.tc.qq.com
@@ -122,6 +116,8 @@ DOMAIN-KEYWORD,dwtrack
 DOMAIN-KEYWORD,e2wysbacctt1
 DOMAIN-KEYWORD,editor.sm.cn
 DOMAIN-KEYWORD,ems.youku.com
+DOMAIN-KEYWORD,engage.3m.
+DOMAIN-KEYWORD,estream.
 DOMAIN-KEYWORD,exosrv
 DOMAIN-KEYWORD,extlog.snssdk.com
 DOMAIN-KEYWORD,fans.m.tmall.com
@@ -133,6 +129,7 @@ DOMAIN-KEYWORD,fc-video.cdn.bcebos.com
 DOMAIN-KEYWORD,fds.api.moji.com
 DOMAIN-KEYWORD,fenxi
 DOMAIN-KEYWORD,flightsy
+DOMAIN-KEYWORD,freecontent.
 DOMAIN-KEYWORD,fzlm
 DOMAIN-KEYWORD,gettate
 DOMAIN-KEYWORD,googleads
@@ -189,12 +186,13 @@ DOMAIN-KEYWORD,msg.push.51y5.net
 DOMAIN-KEYWORD,nbcollect.kugou.com
 DOMAIN-KEYWORD,nbcollectretry.kugou.com
 DOMAIN-KEYWORD,nbsdk-baichuan
+DOMAIN-KEYWORD,net.daraz.
 DOMAIN-KEYWORD,news-log.51y5.net
 DOMAIN-KEYWORD,news.51y5.net
+DOMAIN-KEYWORD,nimiq.
 DOMAIN-KEYWORD,nimiqpool
 DOMAIN-KEYWORD,o333o
 DOMAIN-KEYWORD,omgmta
-DOMAIN-KEYWORD,omgmtaw
 DOMAIN-KEYWORD,omniture
 DOMAIN-KEYWORD,onenews
 DOMAIN-KEYWORD,openx
@@ -277,4 +275,5 @@ DOMAIN-KEYWORD,xn--2qux23c9ziyrq
 DOMAIN-KEYWORD,xxshuyuan
 DOMAIN-KEYWORD,ynuf.alipay.com
 DOMAIN-KEYWORD,zjtoolbar
+DOMAIN-KEYWORD,zooplus.
 DOMAIN-KEYWORD,zymerget

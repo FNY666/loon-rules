@@ -1,7 +1,6 @@
-# 信息学版 代理 IP-CIDR6 去重+后缀涵盖消减
+# minimized 代理/IP-CIDR6: 14 rules (exact-equivalent, see audit)
 IP-CIDR6,2001:67c:4e8::/48
 IP-CIDR6,2001:b28:f23c::/47
-IP-CIDR6,2001:b28:f23d::/48
 IP-CIDR6,2001:b28:f23f::/48
 IP-CIDR6,2607:fb10::/32
 IP-CIDR6,2620:100:3000::/40

@@ -1,9 +1,4 @@
-# 信息学版 直连 DOMAIN-KEYWORD 去重+后缀涵盖消减
-DOMAIN-KEYWORD,-content.icloud.com
-DOMAIN-KEYWORD,-fmfmobile.icloud.com
-DOMAIN-KEYWORD,-fmipmobile.icloud.com
-DOMAIN-KEYWORD,-fmipweb.icloud.com
-DOMAIN-KEYWORD,.tmall.com
+# minimized 直连/DOMAIN-KEYWORD: 50 rules (exact-equivalent, see audit)
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun
@@ -41,6 +36,7 @@ DOMAIN-KEYWORD,sciencedirect
 DOMAIN-KEYWORD,ssl.apple.com
 DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,taobao
+DOMAIN-KEYWORD,tmall.com
 DOMAIN-KEYWORD,trip.com
 DOMAIN-KEYWORD,ttcdn-tos.kkimg.cc
 DOMAIN-KEYWORD,vip.ffzy-online

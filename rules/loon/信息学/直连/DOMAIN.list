@@ -1,4 +1,4 @@
-# 信息学版 直连 DOMAIN 去重+后缀涵盖消减
+# minimized 直连/DOMAIN: 218 rules (exact-equivalent, see audit)
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
@@ -42,7 +42,6 @@ DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com
 DOMAIN,4go41hcjtgazdoctqge4o.ourdvsss.com
-DOMAIN,4i0060699wiv380a.aliyunddos1021.com
 DOMAIN,ad.10010.com
 DOMAIN,adguard.com
 DOMAIN,ai.immersivetranslate.com
@@ -93,7 +92,6 @@ DOMAIN,console.gl-inet.com
 DOMAIN,crt.sectigo.com
 DOMAIN,d1nil3qbkxfj92.cloudfront.net
 DOMAIN,d1w1p0smpsoh5j.cloudfront.net
-DOMAIN,d29k19mtgrv4h9g5.aliyunddos1021.com
 DOMAIN,d2p7qknqur0nu9.cloudfront.net
 DOMAIN,d3f0nrrzpmxcu1.cloudfront.net
 DOMAIN,deb.debian.org
@@ -113,7 +111,6 @@ DOMAIN,eco-push-api-client.meiqia.com
 DOMAIN,edge.apple
 DOMAIN,emoticon.futunn.com
 DOMAIN,errlog.umeng.com
-DOMAIN,f7e946062ioy2i8q.aliyunddos1021.com
 DOMAIN,fairplay.l.qq.com
 DOMAIN,filters.adtidy.org
 DOMAIN,foss1.futunn.com
@@ -140,7 +137,6 @@ DOMAIN,liveimg.futunn.com
 DOMAIN,livew.l.qq.com
 DOMAIN,local.adguard.org
 DOMAIN,locale.futunn.com
-DOMAIN,login.microsoftonline.com
 DOMAIN,m3u8.255tv.tk
 DOMAIN,m3u8.mstopq.com
 DOMAIN,moo.qq.com
@@ -161,12 +157,9 @@ DOMAIN,ocsp.sectigo.com
 DOMAIN,ocsp.usertrust.com
 DOMAIN,ok.zuidapic.com
 DOMAIN,origin-a.akamaihd.net
-DOMAIN,outlook.cloud.microsoft
 DOMAIN,outlook.live.com
 DOMAIN,outlook.office.com
 DOMAIN,outlook.office365.com
-DOMAIN,p-bstarstatic.akamaized.net
-DOMAIN,p.bstarstatic.com
 DOMAIN,pi.hole
 DOMAIN,pics.ebaystatic.com
 DOMAIN,postimg.futunn.com
@@ -180,7 +173,6 @@ DOMAIN,release-assets.githubusercontent.com
 DOMAIN,repeater.asus.com
 DOMAIN,rewards.hypixel.net
 DOMAIN,router.asus.com
-DOMAIN,scz9jm3574d83mya.aliyunddos1021.com
 DOMAIN,sdauth.futunn.com
 DOMAIN,sdk.alibaba.com.ailbaba.me
 DOMAIN,securepics.ebaystatic.com
@@ -203,8 +195,6 @@ DOMAIN,trustasia.repository.certum.pl
 DOMAIN,ts.qq.com
 DOMAIN,ts.thefilehosting.com
 DOMAIN,update.googleapis.com
-DOMAIN,upos-bstar-mirrorakam.akamaized.net
-DOMAIN,upos-bstar1-mirrorakam.akamaized.net
 DOMAIN,us.aws.cdn.hf.co
 DOMAIN,use.typekit.net
 DOMAIN,usnewsfile.futunn.com
@@ -227,4 +217,3 @@ DOMAIN,yoo.gtimg.com
 DOMAIN,yr.i.lencr.org
 DOMAIN,yr1.i.lencr.org
 DOMAIN,yr2.i.lencr.org
-DOMAIN,zres.alicdn.com

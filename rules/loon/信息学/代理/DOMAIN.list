@@ -1,11 +1,10 @@
-# 信息学版 代理 DOMAIN 去重+后缀涵盖消减
+# minimized 代理/DOMAIN: 2026 rules (exact-equivalent, see audit)
 DOMAIN,1password.drift.click
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
 DOMAIN,a.kickstarter.com
 DOMAIN,acdn.mercury.com
-DOMAIN,adobeereg.com
 DOMAIN,aff.equalweb.com
 DOMAIN,affportal.bhphoto.com
 DOMAIN,agb9r0ad.qllfkl.com
@@ -14,7 +13,6 @@ DOMAIN,ajax.cat.net
 DOMAIN,ak.sail-horizon.com
 DOMAIN,akmcdnoversea-tw.inter.iqiyi.com
 DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
-DOMAIN,amazon-omni-cdn.com
 DOMAIN,analytics.welcomesoftware.com
 DOMAIN,apache.cbox.biz
 DOMAIN,apache.claz.org
@@ -35,7 +33,6 @@ DOMAIN,api.dicebear.com
 DOMAIN,api.fontshare.com
 DOMAIN,api.iconify.design
 DOMAIN,api.indexnow.org
-DOMAIN,api.mixpanel.com
 DOMAIN,api.qrserver.com
 DOMAIN,api.simplesvg.com
 DOMAIN,api.together.xyz
@@ -235,7 +232,6 @@ DOMAIN,bundle.trysavvy.com
 DOMAIN,bundlephobia.com
 DOMAIN,bundler.nice-team.net
 DOMAIN,busuanzi.ibruce.info
-DOMAIN,bybit.ada.support
 DOMAIN,bytescale.mobbin.com
 DOMAIN,bzip.org
 DOMAIN,c-tiles.locationiq.com
@@ -254,9 +250,6 @@ DOMAIN,cache.mapcomplete.org
 DOMAIN,cache.omnicalculator.com
 DOMAIN,cache.video.iqiyi.com
 DOMAIN,cached.rebuyengine.com
-DOMAIN,cbsi.live.ott.irdeto.com
-DOMAIN,cbsplaylistserver.aws.syncbak.com
-DOMAIN,cbsservice.aws.syncbak.com
 DOMAIN,cdn-app.cart-bot.net
 DOMAIN,cdn-app.pathfactory.com
 DOMAIN,cdn-assets.hinative.com
@@ -281,7 +274,6 @@ DOMAIN,cdn-resize-prod-com.500px.cloud
 DOMAIN,cdn-seo.airdroid.com
 DOMAIN,cdn-service.jp.sumologic.com
 DOMAIN,cdn-share-sprites.flaticon.com
-DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN,cdn-stamplib.casetify.com
 DOMAIN,cdn-static.paw.cloud
 DOMAIN,cdn-static.talent.com
@@ -410,8 +402,6 @@ DOMAIN,cdn.ip2location.com
 DOMAIN,cdn.iplocation.net
 DOMAIN,cdn.ipregistry.co
 DOMAIN,cdn.jamieoliver.com
-DOMAIN,cdn.javmg.com
-DOMAIN,cdn.javmiku.com
 DOMAIN,cdn.jetphotos.com
 DOMAIN,cdn.jitbit.com
 DOMAIN,cdn.joincommunity.xyz
@@ -489,7 +479,6 @@ DOMAIN,cdn.scalar.com
 DOMAIN,cdn.schemaapp.com
 DOMAIN,cdn.sciencecast.org
 DOMAIN,cdn.sedo.com
-DOMAIN,cdn.segment.com
 DOMAIN,cdn.seondf.com
 DOMAIN,cdn.seonintelligence.com
 DOMAIN,cdn.servicebell.com
@@ -515,7 +504,6 @@ DOMAIN,cdn.studio.f5.com
 DOMAIN,cdn.sunofbeaches.com
 DOMAIN,cdn.super.com
 DOMAIN,cdn.svgator.com
-DOMAIN,cdn.svgporn.com
 DOMAIN,cdn.syftdata.com
 DOMAIN,cdn.system1.com
 DOMAIN,cdn.tatlerasia.com
@@ -611,7 +599,6 @@ DOMAIN,cdnjs.cat.net
 DOMAIN,cdnorg.d.miui.com
 DOMAIN,cdns.gigya.com
 DOMAIN,cdnsecakmi.kaltura.com
-DOMAIN,cdnstatic.porno-cum.com
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN,cdnstatic.w1mp.com
 DOMAIN,cdnstatic.w4nkr.com
@@ -748,7 +735,6 @@ DOMAIN,dl2.xmind.net
 DOMAIN,dl3.xmind.net
 DOMAIN,dlstats.izzyondroid.org
 DOMAIN,dma.canyon.com
-DOMAIN,dmm-extension.com
 DOMAIN,docs.mrchromebox.tech
 DOMAIN,down.filen-1.net
 DOMAIN,down.filen-2.net
@@ -786,7 +772,6 @@ DOMAIN,dz2cdn1.dzone.com
 DOMAIN,e.calibermind.com
 DOMAIN,e3.365dm.com
 DOMAIN,eclats.crans.org
-DOMAIN,edge.steam-dns.top.comcast.net
 DOMAIN,eightcha.com
 DOMAIN,embed-audio.cnevids.com
 DOMAIN,embed.getwally.net
@@ -810,7 +795,6 @@ DOMAIN,event-assets.gsma.com
 DOMAIN,events.ld.catamorphic.com
 DOMAIN,events.tableplus.com
 DOMAIN,exbd.ex.co
-DOMAIN,f-droid.org
 DOMAIN,f.convertkit.com
 DOMAIN,f.start.me
 DOMAIN,f.upanh.tv
@@ -825,7 +809,6 @@ DOMAIN,fast.appcues.com
 DOMAIN,fdn.gsmarena.com
 DOMAIN,fdn2.gsmarena.com
 DOMAIN,fdroid.tetaneutral.net
-DOMAIN,fedorapeople.org
 DOMAIN,file.izanm.org
 DOMAIN,file1.hkepc.net
 DOMAIN,files.buildwithfern.com
@@ -887,13 +870,10 @@ DOMAIN,ghfast.top
 DOMAIN,ghgo.xyz
 DOMAIN,gimp.ip-connect.info
 DOMAIN,gis.pinkbike.org
-DOMAIN,github-api.arkoselabs.com
-DOMAIN,github.armbian.com
 DOMAIN,global-assets.fitch.group
 DOMAIN,global.divhunt.com
 DOMAIN,gnu.askapache.com
 DOMAIN,go.imperva.com
-DOMAIN,godoc.org
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,gog.qtlglb.com
 DOMAIN,gotest.tools
@@ -901,14 +881,12 @@ DOMAIN,gpl.savoirfairelinux.net
 DOMAIN,gravatar.cat.net
 DOMAIN,gravatar.tapglb.com
 DOMAIN,grpc.biliapi.net
-DOMAIN,gstatic.com
 DOMAIN,hawky.pcgamer.com
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,hbolb.onwardsmg.com
 DOMAIN,hbounify-prod.evergent.com
 DOMAIN,headway-widget.net
 DOMAIN,hello.zonos.com
-DOMAIN,hentai0.com
 DOMAIN,heroicons.com
 DOMAIN,hips.hearstapps.com
 DOMAIN,home.integrate.com
@@ -944,7 +922,6 @@ DOMAIN,i.xxxshake.com
 DOMAIN,i1.xiaoyakankan.com
 DOMAIN,i2.xiaoyakankan.com
 DOMAIN,i3.xiaoyakankan.com
-DOMAIN,icdn.javxx.com
 DOMAIN,icms-image.slatic.net
 DOMAIN,icons.buffer.com
 DOMAIN,icons.ferndocs.com
@@ -1178,7 +1155,6 @@ DOMAIN,lzd-img-global.slatic.net
 DOMAIN,lzip.nongnu.org
 DOMAIN,m-cdn.phonearena.com
 DOMAIN,m.bilibili.com
-DOMAIN,m.porn3dx.com
 DOMAIN,m3u8.girigirilove.com
 DOMAIN,magic.scalar.com
 DOMAIN,mantisloader.mantis-awx.com
@@ -1486,7 +1462,6 @@ DOMAIN,nas2.d.tube
 DOMAIN,nbbb1bb7.pmhcjk.com
 DOMAIN,nel.bgptools-agent-cf.com
 DOMAIN,nextplore.vercel.zapier-deployment.com
-DOMAIN,nextra.site
 DOMAIN,nightly.link
 DOMAIN,no-cache.hubspot.com
 DOMAIN,nobara-images.nobaraproject.org
@@ -1504,7 +1479,6 @@ DOMAIN,ntp6.ntp-servers.net
 DOMAIN,ntp7.ntp-servers.net
 DOMAIN,o.n1mp.org
 DOMAIN,oaos-resources.allstate.com
-DOMAIN,onepluscommunityserver.com
 DOMAIN,ood.opsource.net
 DOMAIN,ooo.0o0.ooo
 DOMAIN,open-vsx.org
@@ -1559,10 +1533,6 @@ DOMAIN,plugins.pubtailer.com
 DOMAIN,pm1.aninoapps.com
 DOMAIN,png.pngtree.com
 DOMAIN,pool.jortage.com
-DOMAIN,practivate.adobe
-DOMAIN,practivate.adobe.ipp
-DOMAIN,practivate.adobe.newoa
-DOMAIN,practivate.adobe.ntp
 DOMAIN,previews.fleek.co
 DOMAIN,pro2-ui-assets-s3-fy.myportfolio.com
 DOMAIN,prod-images.rippling.com
@@ -1575,9 +1545,7 @@ DOMAIN,public-us-pingsx.api.clonoth.com
 DOMAIN,public.hare200.com
 DOMAIN,public.komiic.com
 DOMAIN,public.zoorix.com
-DOMAIN,publicsuffix.org
 DOMAIN,pubmirrors.dal.corespace.com
-DOMAIN,pytorch.org
 DOMAIN,q676790b.pmhcjk.com
 DOMAIN,quriobot.com
 DOMAIN,r2.1hanime.com
@@ -1632,7 +1600,6 @@ DOMAIN,rt2.maphub.net
 DOMAIN,rt3.maphub.net
 DOMAIN,rtcg-access.bytevcloud.com
 DOMAIN,rts-static-prod.freshworksapi.com
-DOMAIN,rubygems.org
 DOMAIN,rules1.clearurls.xyz
 DOMAIN,rules2.clearurls.xyz
 DOMAIN,rum-agent.na-01.cloud.solarwinds.com
@@ -1804,7 +1771,6 @@ DOMAIN,static.izanmei.icu
 DOMAIN,static.j51.net
 DOMAIN,static.k2s.cc
 DOMAIN,static.karousell.com
-DOMAIN,static.killedbygoogle.com
 DOMAIN,static.klaviyo.com
 DOMAIN,static.lwn.net
 DOMAIN,static.maphub.net
@@ -1879,10 +1845,6 @@ DOMAIN,statics.simpshub.com
 DOMAIN,staticw2.yotpo.com
 DOMAIN,stats.snipaste.com
 DOMAIN,stbff.newfold.com
-DOMAIN,steam.apac.qtlglb.com
-DOMAIN,steam.eca.qtlglb.com
-DOMAIN,steam.naeu.qtlglb.com
-DOMAIN,steam.ru.qtlglb.com
 DOMAIN,stimg.sooplive.com
 DOMAIN,storage.courtlistener.com
 DOMAIN,storage.deepin.org
@@ -1949,13 +1911,9 @@ DOMAIN,tn.txxx.tube
 DOMAIN,tomshardware-data.community.forum
 DOMAIN,tools.refokus.com
 DOMAIN,top1cdn.top1health.com
-DOMAIN,torrindex.net
 DOMAIN,tour-content-cdn.kellymadisonmedia.com
 DOMAIN,townsquare.media
 DOMAIN,translomatic.foxfortmobile.com
-DOMAIN,tubi.video
-DOMAIN,tug.org
-DOMAIN,tukaani.org
 DOMAIN,turbo.build
 DOMAIN,twemoji.maxcdn.com
 DOMAIN,twenty-icons.com

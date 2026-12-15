@@ -1,4 +1,4 @@
-# 信息学版 服务分流 DOMAIN-KEYWORD 去重+后缀涵盖消减
+# minimized 服务分流/DOMAIN-KEYWORD: 35 rules (exact-equivalent, see audit)
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 DOMAIN-KEYWORD,anthropic
@@ -21,8 +21,6 @@ DOMAIN-KEYWORD,notebooklm.google
 DOMAIN-KEYWORD,nowtv100
 DOMAIN-KEYWORD,olevod
 DOMAIN-KEYWORD,openai
-DOMAIN-KEYWORD,openaiapi
-DOMAIN-KEYWORD,openaicom
 DOMAIN-KEYWORD,qiyi
 DOMAIN-KEYWORD,rthklive
 DOMAIN-KEYWORD,steambroadcast

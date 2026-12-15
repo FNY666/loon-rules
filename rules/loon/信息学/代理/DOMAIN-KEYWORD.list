@@ -1,19 +1,14 @@
-# 信息学版 代理 DOMAIN-KEYWORD 去重+后缀涵盖消减
+# minimized 代理/DOMAIN-KEYWORD: 86 rules (exact-equivalent, see audit)
 DOMAIN-KEYWORD,-assets.dmm.co.jp
 DOMAIN-KEYWORD,-assets.worldsex.com
-DOMAIN-KEYWORD,-cdn.eporner.com
 DOMAIN-KEYWORD,-files.gitbook.io
 DOMAIN-KEYWORD,-images.disco-api.com
 DOMAIN-KEYWORD,-res.cloudinary.com
-DOMAIN-KEYWORD,-spotify-
-DOMAIN-KEYWORD,-thumbs.pornhost.com
 DOMAIN-KEYWORD,-thumbs.worldsex.com
-DOMAIN-KEYWORD,.pinterest.
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,99avcdn
 DOMAIN-KEYWORD,abema
-DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,adobe
 DOMAIN-KEYWORD,amazon
 DOMAIN-KEYWORD,anthropic
@@ -74,13 +69,11 @@ DOMAIN-KEYWORD,sci-hub
 DOMAIN-KEYWORD,scripts.trustpilot.com
 DOMAIN-KEYWORD,skydrive
 DOMAIN-KEYWORD,spotify
-DOMAIN-KEYWORD,spotify.com
 DOMAIN-KEYWORD,static.grammarly.com
 DOMAIN-KEYWORD,static.trustpilot.com
 DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,telegram
 DOMAIN-KEYWORD,tiktok
-DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,tvbanywhere
 DOMAIN-KEYWORD,twimg
