@@ -342,3 +342,10 @@ rules/loon/系统/谷歌微软/blackmatrix7-MicrosoftEdge.list	https://raw.githu
 rules/loon/系统/谷歌微软/quixoticheart-googlefcm.list	https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/googlefcm.list
 rules/loon/系统/谷歌微软/quixoticheart-microsoft-cn.list	https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/microsoft-cn.list
 ttyyss2233/apns.list	https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/rules/apns.list
+viewer12/OverseasAI.list	https://raw.githubusercontent.com/viewer12/OverseasAI.list/main/rule/Loon/OverseasAI/OverseasAI.list
+blackmatrix7/NTPService.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/NTPService/NTPService.list
+blackmatrix7/Emby.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Emby/Emby.list
+blackmatrix7/DNS.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DNS/DNS.list
+blackmatrix7/ChinaDNS.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaDNS/ChinaDNS.list
+acl4ssr/UnBan.list	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
+acl4ssr/ChinaMedia.list	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list
